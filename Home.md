@@ -1,9 +1,9 @@
 # Launch drones
 
-1. open motive with proper configuration file so that the vehicles show up, run `exec_motiv_client`
-2. ssh into vehicles (user: `root`, password: ***********)
-3. check config files in `~/mikipilot/config/cm_config_data.txt`
-4. run gcs
+1. open motive with proper configuration file so that the vehicles show up
+2. run `exec_motiv_client`
+3. ssh into vehicles (user: `root`, password: ***********)
+4. check config files in `~/mikipilot/config/cm_config_data.txt`
 5. run `~/mikipilot/build/exec_fsw 2>&1 | tee -a date.log`
 6. open gcs
 7. double ctrl-click vehicle
